@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interaktywna strona</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Moja interaktywna strona</h1>
+    <div class="container">
+        <div class="card">
+            <h2>Licznik</h2>
+            <p id="counter-display">0</p>
+            <!-- TODO: dodaj przycisk zwiększający licznik -->
+             <button onclick="addPoint()">+1</button>
+             <button onclick="resetPoint()">Reset</button>
+        </div>
+        <div class="card">
+            <h2>Losowanie</h2>
+            <p id="random-display">Kliknij i sprawdź!</p>
+            <!-- TODO: dodaj przycisk uruchamiający losowanie -->
+             <button onclick="drawItem()">Losuj!</button>
+        </div>
+        <div class="card">
+            <h2>Widget</h2>
+            <!-- TODO: osadź zewnętrzny widget za pomocą iframe -->
+             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d78010.93579711874!2d20.972317302865157!3d52.337017032887665!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ecf09017c582d%3A0x5218541eae7f741d!2s05-260%20Marki!5e0!3m2!1spl!2spl!4v1795342306187!5m2!1spl!2spl" width="200" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin">Marki</iframe>
+        </div>
+        <div class="card">
+            <h2>Wideo</h2>
+            <iframe width="300" height="300" src="https://www.youtube.com/embed/3nQNiWdeH2Q?si=tNV9mznamgbx6fAo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
