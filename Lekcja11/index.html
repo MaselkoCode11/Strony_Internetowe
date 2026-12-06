@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularz Kontaktowy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Napisz do nas</h1>
+    <form id="contact-form">
+        <label for="name">Imię</label>
+        <input id="name" type="text" required />
+        <label for="email">email</label>
+        <input id="email" type="email" placeholder="example@example.me" required>
+        <label for="age">Wiek</label>
+        <input id="age" type="number" min="0" max="120" required>
+        <label for="birth-date">Data urodzenia</label>
+        <input id="birth-date" type="date" required>
+        <label for="phone">Numer telefonu</label>
+        <input id="phone" type="tel" placeholder="np. 123 456 789" required>
+        <label for="message">Wiadomosci</label>
+        <textarea id="message" rows="5"></textarea>
+        <button type="submit">Wyslij</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
