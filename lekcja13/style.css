@@ -1,0 +1,37 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  margin: 40px;
+}
+
+table { margin: 20px auto; border-collapse: collapse; }
+th, td { border: 1px solid #333; padding: 8px 16px; }
+
+th { background-color: #f0a030; color: white; }
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#album tr:hover td {
+  background-color: #fff3e0;
+  
+}
+
+.Zwykła {
+  background-color: #e0e0e0;
+}
+
+.dobra {
+  background-color: #90caf9;
+}
+
+.epicka {
+  background-color: #f48fb1;
+}
+
+.legendarna {
+  background-color: #ffd700;
+}
